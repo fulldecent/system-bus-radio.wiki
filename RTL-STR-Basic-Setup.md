@@ -98,3 +98,4 @@ With this approach I achieved audible signals up to only several inches away fro
   2. A 1,000-band equalizer based on the envelope above (see RTL Power above)
   3. Demodulate with AM
   4. Tight bandpass at 440 Hz (for a 440 Hz system bus signal)
+* Better hardware. If you can recommend a better RTL-SDR, antenna, LNA, upconverter that might help, please let me know and I can add to my [project tip jar](https://github.com/fulldecent/system-bus-radio#system-bus-radio).
